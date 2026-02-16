@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Data
+*.db
+
+# OS
+.DS_Store
+
+# Notebooks
+.ipynb_checkpoints/

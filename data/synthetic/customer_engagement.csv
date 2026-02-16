@@ -1,0 +1,21 @@
+customer_id,country,city,channel,device_type,visits_30d,events_30d,last_event_days_ago,avg_event_value,converted
+C001,UAE,Dubai,web,mobile,8,22,2,45.10,1
+C002,Saudi Arabia,Riyadh,web,desktop,5,10,7,12.40,0
+C003,Kuwait,Kuwait City,app,mobile,12,30,1,60.00,1
+C004,Qatar,Doha,web,desktop,3,6,14,8.20,0
+C005,Oman,Muscat,app,mobile,9,18,3,25.00,1
+C006,Bahrain,Manama,web,tablet,4,9,10,15.30,0
+C007,UAE,Abu Dhabi,app,mobile,11,26,2,52.10,1
+C008,Saudi Arabia,Jeddah,web,desktop,6,12,6,18.90,0
+C009,Kuwait,Kuwait City,app,mobile,10,24,4,41.00,1
+C010,Qatar,Doha,web,mobile,2,4,20,7.50,0
+C011,Oman,Muscat,app,tablet,7,16,5,22.60,1
+C012,Bahrain,Manama,web,desktop,3,5,12,9.80,0
+C013,UAE,Dubai,app,mobile,13,34,1,70.20,1
+C014,Saudi Arabia,Riyadh,web,mobile,4,8,9,14.00,0
+C015,Kuwait,Kuwait City,app,mobile,9,21,3,38.50,1
+C016,Qatar,Doha,web,desktop,5,11,8,16.20,0
+C017,Oman,Muscat,app,mobile,8,19,4,28.40,1
+C018,Bahrain,Manama,web,tablet,2,3,18,6.90,0
+C019,UAE,Abu Dhabi,app,mobile,12,29,2,55.00,1
+C020,Saudi Arabia,Jeddah,web,desktop,6,13,7,19.50,0
