@@ -16,6 +16,9 @@ Synthetic CSV with aggregated customer engagement metrics:
 - Recent activity (visits, events, recency)
 - Target label `converted` (0/1)
 
+## Data Dictionary
+See `docs/data_dictionary.md` for field definitions.
+
 ## Workflow
 - Load synthetic dataset
 - Basic EDA (optional notebook)
@@ -32,8 +35,27 @@ Synthetic CSV with aggregated customer engagement metrics:
 2. Install dependencies: `pip install -r requirements.txt`
 3. Train the model: `python src/train.py`
 
+## Makefile Shortcuts
+`make install`, `make train`
+
+## Example Output
+The training script prints metrics like:
+
+```
+Model metrics:
+accuracy: <value>
+f1: <value>
+```
+
+Values depend on the synthetic data and split.
+
 ## Safety Note
 Everything in this repository is fictional and synthetic. No real company names, schemas, data, or business logic are included.
+
+## Roadmap
+- Add cross‑validation and model persistence
+- Add simple feature importance report
+- Add automated data checks
 
 ## License
 MIT
